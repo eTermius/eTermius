@@ -1,4 +1,15 @@
-## Hi there 👋
+## What's uppp fellas
+welcome to my own space, as u might know I'm a computer engineering student at UON in Baghdad/Iraq.
+Primary stage...
+
+I'm interested in Cyber security, Network engineering and hardware Physical architecture (I don't really know much about any of them yet).
+
+I'm currently going with college flow but,
+learning ***Cpp for Apps optimization and beginner level coding***, about to start Cisco's CCNA course and then taking a Cert for better job chances...
+
+Trying to Accomplish a A full advanced calculator (not scientific) that considers Operation levels, square roots, powers and so on...
+
+
 
 <!--
 **eTermius/eTermius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
