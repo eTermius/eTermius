@@ -1,4 +1,5 @@
-## What's uppp fellas
+## About me...
+What's uppp fellas
 welcome to my own space, as u might know I'm a computer engineering student at UON in Baghdad/Iraq.
 Primary stage...
 
@@ -9,6 +10,9 @@ learning ***Cpp for Apps optimization and beginner level coding***, about to sta
 
 Trying to Accomplish a A full advanced calculator (not scientific) that considers Operation levels, square roots, powers and so on...
 
+## Hobbies
+- I really like Table tennis, Valley ball and swimming.
+- I like playing video games (Specially souls games).
 
 
 <!--
