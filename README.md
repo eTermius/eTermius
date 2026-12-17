@@ -6,15 +6,16 @@ Primary stage...
 
 I'm interested in Cyber security, Network engineering and hardware Physical architecture (I don't really know much about any of them yet).
 
-I'm currently going with college flow but,
-learning ***Cpp for Apps optimization and beginner level coding***, about to start Cisco's CCNA course and then taking a Cert for better job chances...
-
-Trying to Accomplish a A full advanced calculator (not scientific) that considers Operation levels, square roots, powers and so on...
-
 ## Hobbies
 - I really like Table tennis, Valley ball and swimming.
 - I like playing video games (Specially souls games).
 
+## Learning 
+I'm currently going with college flow but,
+learning ***Cpp for Apps optimization and beginner level coding***, about to start Cisco's CCNA course and then taking a Cert for better job chances...
+
+## Targets
+Trying to Accomplish a A full advanced calculator (not scientific) that considers Operation levels, square roots, powers and so on...
 
 <!--
 **eTermius/eTermius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
